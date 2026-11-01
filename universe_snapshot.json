@@ -1,6 +1,6 @@
 {
-  "month": "2026-10",
-  "updated_at": "2026-10-01T13:59:08.832191+01:00",
+  "month": "2026-11",
+  "updated_at": "2026-11-01T13:59:33.361593+00:00",
   "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
   "companies": [
     {
@@ -770,12 +770,6 @@
       "company": "Corpay",
       "cik": 1175454,
       "sector": "Financials"
-    },
-    {
-      "ticker": "CTVA",
-      "company": "Corteva",
-      "cik": 1755672,
-      "sector": "Materials"
     },
     {
       "ticker": "CSGP",
@@ -1847,7 +1841,7 @@
     },
     {
       "ticker": "MCK",
-      "company": "McKesson Corporation",
+      "company": "McKesson",
       "cik": 927653,
       "sector": "Health Care"
     },
@@ -2152,12 +2146,6 @@
       "sector": "Information Technology"
     },
     {
-      "ticker": "PSKY",
-      "company": "Paramount Skydance Corporation",
-      "cik": 2041610,
-      "sector": "Communication Services"
-    },
-    {
       "ticker": "PH",
       "company": "Parker Hannifin",
       "cik": 76334,
@@ -2266,16 +2254,16 @@
       "sector": "Financials"
     },
     {
-      "ticker": "PEG",
-      "company": "Public Service Enterprise Group",
-      "cik": 788784,
-      "sector": "Utilities"
-    },
-    {
       "ticker": "PTC",
       "company": "PTC Inc.",
       "cik": 857005,
       "sector": "Information Technology"
+    },
+    {
+      "ticker": "PEG",
+      "company": "Public Service Enterprise Group",
+      "cik": 788784,
+      "sector": "Utilities"
     },
     {
       "ticker": "PSA",
@@ -2290,10 +2278,10 @@
       "sector": "Consumer Discretionary"
     },
     {
-      "ticker": "PWR",
-      "company": "Quanta Services",
-      "cik": 1050915,
-      "sector": "Industrials"
+      "ticker": "Q",
+      "company": "Qnity Electronics",
+      "cik": 2058873,
+      "sector": "Information Technology"
     },
     {
       "ticker": "QCOM",
@@ -2302,16 +2290,16 @@
       "sector": "Information Technology"
     },
     {
+      "ticker": "PWR",
+      "company": "Quanta Services",
+      "cik": 1050915,
+      "sector": "Industrials"
+    },
+    {
       "ticker": "DGX",
       "company": "Quest Diagnostics",
       "cik": 1022079,
       "sector": "Health Care"
-    },
-    {
-      "ticker": "Q",
-      "company": "Qnity Electronics",
-      "cik": 2058873,
-      "sector": "Information Technology"
     },
     {
       "ticker": "RL",
@@ -2330,12 +2318,6 @@
       "company": "Reddit",
       "cik": 1713445,
       "sector": "Communication Services"
-    },
-    {
-      "ticker": "RTX",
-      "company": "RTX Corporation",
-      "cik": 101829,
-      "sector": "Industrials"
     },
     {
       "ticker": "O",
@@ -2369,7 +2351,7 @@
     },
     {
       "ticker": "RMD",
-      "company": "ResMed|",
+      "company": "ResMed",
       "cik": 943819,
       "sector": "Health Care"
     },
@@ -2414,6 +2396,12 @@
       "company": "Royal Caribbean Group",
       "cik": 884887,
       "sector": "Consumer Discretionary"
+    },
+    {
+      "ticker": "RTX",
+      "company": "RTX Corporation",
+      "cik": 101829,
+      "sector": "Industrials"
     },
     {
       "ticker": "SPGI",
@@ -2474,6 +2462,12 @@
       "company": "Simon Property Group",
       "cik": 1063761,
       "sector": "Real Estate"
+    },
+    {
+      "ticker": "SKYD",
+      "company": "Skydance",
+      "cik": 2041610,
+      "sector": "Communication Services"
     },
     {
       "ticker": "SWKS",
@@ -2710,6 +2704,12 @@
       "sector": "Financials"
     },
     {
+      "ticker": "TWLO",
+      "company": "Twilio",
+      "cik": 1447669,
+      "sector": "Information Technology"
+    },
+    {
       "ticker": "TYL",
       "company": "Tyler Technologies",
       "cik": 860731,
@@ -2872,6 +2872,12 @@
       "sector": "Materials"
     },
     {
+      "ticker": "VYLR",
+      "company": "Vylor",
+      "cik": 2128626,
+      "sector": "Consumer Staples"
+    },
+    {
       "ticker": "WRB",
       "company": "W. R. Berkley Corporation",
       "cik": 11544,
@@ -2899,12 +2905,6 @@
       "ticker": "DIS",
       "company": "Walt Disney Company (The)",
       "cik": 1744489,
-      "sector": "Communication Services"
-    },
-    {
-      "ticker": "WBD",
-      "company": "Warner Bros. Discovery",
-      "cik": 1437107,
       "sector": "Communication Services"
     },
     {
