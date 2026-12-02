@@ -1,6 +1,6 @@
 {
-  "month": "2026-11",
-  "updated_at": "2026-11-01T13:59:33.361593+00:00",
+  "month": "2026-12",
+  "updated_at": "2026-12-02T03:55:39.675305+00:00",
   "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
   "companies": [
     {
@@ -1618,12 +1618,6 @@
       "sector": "Financials"
     },
     {
-      "ticker": "KVUE",
-      "company": "Kenvue",
-      "cik": 1944048,
-      "sector": "Consumer Staples"
-    },
-    {
       "ticker": "KDP",
       "company": "Keurig Dr Pepper",
       "cik": 1418135,
@@ -2084,6 +2078,12 @@
       "company": "Occidental Petroleum",
       "cik": 797468,
       "sector": "Energy"
+    },
+    {
+      "ticker": "OKTA",
+      "company": "Okta, Inc.",
+      "cik": 1660134,
+      "sector": "Information Technology"
     },
     {
       "ticker": "ODFL",
